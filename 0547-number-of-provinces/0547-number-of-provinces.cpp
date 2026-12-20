@@ -1,19 +1,11 @@
 class Solution {
 public:
-    void bfs(int node, vector<vector<int>>& isConnected, vector<bool>& visit){
-        queue<int>q;
-        q.push(node);
+    void dfs(int node, vector<vector<int>>& isConnected, vector<bool>& visit){
         visit[node] = true;
 
-        while( !q.empty()){
-            node = q.front();
-            q.pop();
-
-            for (int i = 0; i < isConnected.size(); i++) {
-                if (isConnected[node][i] && !visit[i]) {
-                    q.push(i);
-                    visit[i] = true;
-                }
+        for(int i = 0; i < isConnected.size(); i++){
+            if(isConnected[node][i] && !visit[i]){
+                dfs(i, isConnected, visit);
             }
         }
     }
@@ -25,7 +17,7 @@ public:
         for(int i = 0; i < n; i++){
             if(!visit[i]){
                 count++;
-                bfs(i, isConnected, visit);
+                dfs(i, isConnected, visit);
             }
         }
 
