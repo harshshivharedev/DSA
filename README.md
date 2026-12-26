@@ -284,4 +284,8 @@ A collection of DSA soluttions from leetcode and gfg
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/shivhareharsh-005/DSA/tree/master/0547-number-of-provinces) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/shivhareharsh-005/DSA/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
